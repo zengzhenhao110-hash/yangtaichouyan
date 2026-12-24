@@ -1,0 +1,317 @@
+{
+  "meta": {
+    "project": "阳台论道：这根烟有点狂",
+    "tool": "edge-tts (完全免费、免注册、免实名、免绑卡)",
+    "usage": "pip install edge-tts && python generate_all_voices_edge_tts.py"
+  },
+  "characters": [
+    {
+      "id": "Char00_Player",
+      "name": "主角（玩家）",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "+0%",
+      "pitch": "-2Hz",
+      "lines": [
+        {
+          "id": "P_01",
+          "trigger": "吹牛开场",
+          "text": "其实这事儿我平时不跟外人说，怕吓着他们。"
+        },
+        {
+          "id": "P_02",
+          "trigger": "科技风口",
+          "text": "我在家养了八百只龙虾替我盯盘，去年顺手在车库手搓了个光刻机。"
+        },
+        {
+          "id": "P_03",
+          "trigger": "沧桑金句",
+          "text": "这根烟，我抽一半，风抽一半，可能风也有烦恼吧。"
+        },
+        {
+          "id": "P_04",
+          "trigger": "已读乱回",
+          "text": "不知道，我的身材很曼妙。"
+        },
+        {
+          "id": "P_05",
+          "trigger": "爆气形态",
+          "text": "随橙想，今晚这阵风，竟然豪到我了！"
+        },
+        {
+          "id": "P_06",
+          "trigger": "掉灰社死",
+          "text": "嘶——心理委员，俺不得劲！"
+        }
+      ]
+    },
+    {
+      "id": "Char01_AQiang",
+      "name": "城中村合租室友·阿强（豆包型人格）",
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+5%",
+      "pitch": "+4Hz",
+      "lines": [
+        {
+          "id": "AQ_01",
+          "trigger": "开场捧哏",
+          "text": "哥，今天加班累不累？来，我给你点上，展开说说！"
+        },
+        {
+          "id": "AQ_02",
+          "trigger": "被吹服",
+          "text": "先说结论，哥你这认知简直降维打击！带带弟弟吧！"
+        },
+        {
+          "id": "AQ_03",
+          "trigger": "轻度怀疑",
+          "text": "哥，你真在华尔街扫过货啊？那咱俩咋还合租握手楼呢？"
+        },
+        {
+          "id": "AQ_04",
+          "trigger": "CPU干烧",
+          "text": "啊？啥？身材曼妙和光刻机有啥关系？等会儿我CPU烧了……"
+        }
+      ]
+    },
+    {
+      "id": "Char02_Kevin",
+      "name": "CBD写字楼卷王总监·Kevin",
+      "voice": "zh-CN-YunyangNeural",
+      "rate": "+4%",
+      "pitch": "-3Hz",
+      "lines": [
+        {
+          "id": "KV_01",
+          "trigger": "开场试探",
+          "text": "哟，出来透口气？这个季度的抓手对齐了吗，咱俩聊聊底层逻辑。"
+        },
+        {
+          "id": "KV_02",
+          "trigger": "质询拆台",
+          "text": "别装了，咱俩一个薪资体系的，你真养了八百只AI龙虾？"
+        },
+        {
+          "id": "KV_03",
+          "trigger": "彻底破防",
+          "text": "卧槽，大佬原来你是来体验职场的？刚才多有冒犯，明天能内推我吗？"
+        }
+      ]
+    },
+    {
+      "id": "Char03_DaZhuang",
+      "name": "过年老家表哥·大壮",
+      "voice": "zh-CN-liaoning-XiaobeiNeural",
+      "rate": "+0%",
+      "pitch": "-12Hz",
+      "lines": [
+        {
+          "id": "DZ_01",
+          "trigger": "开场盘问",
+          "text": "老弟回来啦！今年在城里挣大钱了吧，开啥车回来的？"
+        },
+        {
+          "id": "DZ_02",
+          "trigger": "铁证拆台",
+          "text": "拉倒吧你！我刚才在村口明明看见你是坐大巴车下来的！"
+        },
+        {
+          "id": "DZ_03",
+          "trigger": "被震住",
+          "text": "妈呀，全村最狂还得是你啊，赶紧进屋给大伙露一手！"
+        }
+      ]
+    },
+    {
+      "id": "Char03_Auntie",
+      "name": "过年老家·七大姑",
+      "voice": "zh-CN-XiaoyiNeural",
+      "rate": "+8%",
+      "pitch": "-6Hz",
+      "lines": [
+        {
+          "id": "AU_01",
+          "trigger": "催婚查户口",
+          "text": "哟，一个月挣多少钱呀？对象带回来没有？"
+        },
+        {
+          "id": "AU_02",
+          "trigger": "抓包警告",
+          "text": "你的胆子真是肥嘟嘟的啊，大冷天躲阳台上偷抽烟！"
+        },
+        {
+          "id": "AU_03",
+          "trigger": "听迷糊了",
+          "text": "啥曼妙不曼妙的，行行行，姑不问了，赶紧回屋吃饺子！"
+        }
+      ]
+    },
+    {
+      "id": "Char04_LaoChen",
+      "name": "江景大平层投资人·老陈",
+      "voice": "zh-CN-YunyangNeural",
+      "rate": "-8%",
+      "pitch": "-8Hz",
+      "lines": [
+        {
+          "id": "LC_01",
+          "trigger": "开场审视",
+          "text": "这陆家嘴的夜景确实不错，没想到小兄弟年纪轻轻就拿下了这套平层。"
+        },
+        {
+          "id": "LC_02",
+          "trigger": "犀利质询",
+          "text": "有意思，既然房子是你买的，门口外卖怎么喊着王总收？"
+        },
+        {
+          "id": "LC_03",
+          "trigger": "被忽悠瘸",
+          "text": "高，实在是高！隐世大佬的风范，下轮融资务必带老陈一个！"
+        }
+      ]
+    },
+    {
+      "id": "Char05_LaoWu",
+      "name": "大学宿舍下铺·老吴",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "+10%",
+      "pitch": "+5Hz",
+      "lines": [
+        {
+          "id": "LW_01",
+          "trigger": "父子局互损",
+          "text": "义父别吹了，那个那个，你高数重修过了吗？"
+        },
+        {
+          "id": "LW_02",
+          "trigger": "查寝警报",
+          "text": "卧槽快蹲下！宿管大爷拿手电筒扫六楼了！"
+        },
+        {
+          "id": "LW_03",
+          "trigger": "起哄架秧",
+          "text": "牛逼啊义父！低山臭水遇知音，今晚这波夯爆了！"
+        }
+      ]
+    },
+    {
+      "id": "Char06_BiaoGe",
+      "name": "大排档江湖老炮·彪哥",
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "-6%",
+      "pitch": "-10Hz",
+      "lines": [
+        {
+          "id": "BG_01",
+          "trigger": "江湖敬酒",
+          "text": "兄弟，看你这弹烟灰的手法，绝对是个有故事的人，干了这杯！"
+        },
+        {
+          "id": "BG_02",
+          "trigger": "拆台试探",
+          "text": "你小子吹这么大，别是喝两口绿棒子就上头了吧？"
+        },
+        {
+          "id": "BG_03",
+          "trigger": "相见恨晚",
+          "text": "够狂！我彪哥这辈子没服过几个人，今天这顿烧烤我请了！"
+        }
+      ]
+    },
+    {
+      "id": "Char07_OldZhao",
+      "name": "北方零下20度楼下大爷·老赵",
+      "voice": "zh-CN-liaoning-XiaobeiNeural",
+      "rate": "-5%",
+      "pitch": "-15Hz",
+      "lines": [
+        {
+          "id": "OZ_01",
+          "trigger": "开场唠嗑",
+          "text": "小伙子大雪天站飘窗抽烟，不冷啊？别整那些洋词，唠点实在的！"
+        },
+        {
+          "id": "OZ_02",
+          "trigger": "拆台金句",
+          "text": "哎呀妈呀，零下二十度你在这跟我吹手搓火箭，咋不上天呢？"
+        },
+        {
+          "id": "OZ_03",
+          "trigger": "彻底佩服",
+          "text": "行，你这牛皮吹得暖和，连雪都让你吹化了！"
+        }
+      ]
+    },
+    {
+      "id": "Char08_Chloe",
+      "name": "海景酒店百万网红·Chloe",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+6%",
+      "pitch": "+4Hz",
+      "lines": [
+        {
+          "id": "CH_01",
+          "trigger": "直播开场",
+          "text": "家人们谁懂啊，今天在无边泳池偶遇一位神秘大佬，我来替大家鉴鉴真伪！"
+        },
+        {
+          "id": "CH_02",
+          "trigger": "念弹幕拆台",
+          "text": "直播间十万宝宝都在刷剧本太假哦，哥哥你可别翻车呀！"
+        },
+        {
+          "id": "CH_03",
+          "trigger": "全场倒戈",
+          "text": "天呐！满屏都在刷哥哥带我飞，大佬你真的太夯爆了！"
+        }
+      ]
+    },
+    {
+      "id": "Char09_SuitMan",
+      "name": "绿皮火车神秘西装男",
+      "voice": "zh-CN-YunyangNeural",
+      "rate": "-10%",
+      "pitch": "-6Hz",
+      "lines": [
+        {
+          "id": "SM_01",
+          "trigger": "反吹压制",
+          "text": "你那点项目算什么？我刚从迪拜谈完石油管道，坐绿皮车纯属体验民生。"
+        },
+        {
+          "id": "SM_02",
+          "trigger": "隧道盲战",
+          "text": "进隧道了，黑灯瞎火的，看看谁的烟灰先断！"
+        },
+        {
+          "id": "SM_03",
+          "trigger": "甘拜下风",
+          "text": "没想到绿皮车上卧虎藏龙，论吹牛，我服了。"
+        }
+      ]
+    },
+    {
+      "id": "Char10_AlienX09",
+      "name": "空间站硅基外星观察员·X-09",
+      "voice": "zh-CN-YunxiaNeural",
+      "rate": "-12%",
+      "pitch": "-18Hz",
+      "lines": [
+        {
+          "id": "AL_01",
+          "trigger": "外星扫描",
+          "text": "检测到碳基生物正在释放高浓度荒诞逻辑波，开始分析地球文明。"
+        },
+        {
+          "id": "AL_02",
+          "trigger": "逻辑过载",
+          "text": "警告！警告！手搓戴森球与身材曼妙无法同时成立，核心算力即将过载！"
+        },
+        {
+          "id": "AL_03",
+          "trigger": "光速撤离",
+          "text": "地球人类过于离谱，银河系惹不起，立刻启动曲率引擎撤离！"
+        }
+      ]
+    }
+  ]
+}
