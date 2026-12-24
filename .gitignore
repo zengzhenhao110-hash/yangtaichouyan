@@ -1,0 +1,17 @@
+# Godot 4 导入缓存与临时文件
+game_project/.godot/
+*.tmp
+*.log
+
+# 历史备份与重复原始素材包（游戏运行所需全部资源均已完整收录在 game_project/resources/ 中）
+bak/
+Drive_*/
+assets/
+
+# Blender 自动备份文件
+*.blend1
+*.blend2
+
+# 系统缩略图缓存
+.DS_Store
+Thumbs.db

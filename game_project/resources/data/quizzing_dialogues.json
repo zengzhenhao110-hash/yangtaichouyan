@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "trigger_thresholds": [
+    45,
+    75
+  ],
+  "time_limit_sec": 4.0,
+  "questions": [
+    {
+      "level_id": 1,
+      "npc": "阿强",
+      "question": "哥，你真在华尔街扫过货啊？那咱俩咋还合租城中村握手楼呢？",
+      "best_counter": "体验底层生活罢了（R07）或 已读乱回（A03）",
+      "fail_penalty_suspicion": 25
+    },
+    {
+      "level_id": 2,
+      "npc": "Kevin",
+      "question": "别装了，咱俩一个薪资体系的，你真在家养了八百只AI龙虾？",
+      "best_counter": "顺杆猛吹科技派 或 吐烟圈物理糊脸",
+      "fail_penalty_suspicion": 28
+    },
+    {
+      "level_id": 3,
+      "npc": "老吴",
+      "question": "义父别吹了，那个那个，你高数重修到底过了没有？",
+      "best_counter": "江湖沧桑转移话题 或 已读乱回（A03）",
+      "fail_penalty_suspicion": 25
+    },
+    {
+      "level_id": 6,
+      "npc": "老陈",
+      "question": "既然这套陆家嘴大平层是你买的，为什么门口外卖喊王总收，你不是姓张吗？",
+      "best_counter": "家族信托避税管家（R06）或 私人岛屿信号不好（R08）",
+      "fail_penalty_suspicion": 30
+    },
+    {
+      "level_id": 7,
+      "npc": "表哥大壮",
+      "question": "拉倒吧！我刚才在村口明明看见你是坐大巴车下来的，超跑呢？",
+      "best_counter": "不知道，我的身材很曼妙（A03）强行干烧CPU",
+      "fail_penalty_suspicion": 35
+    },
+    {
+      "level_id": 8,
+      "npc": "Chloe",
+      "question": "直播间十万宝宝都在刷剧本太假，哥哥你这表是不是义乌批发的呀？",
+      "best_counter": "极限红区弹灰露表 + 雷霆嘉豪（A05）",
+      "fail_penalty_suspicion": 30
+    },
+    {
+      "level_id": 9,
+      "npc": "西装男",
+      "question": "你那点项目算什么？我刚从迪拜谈完石油管道回来！",
+      "best_counter": "手搓戴森球（T10）或 龙卷风摧毁停车场（A10）反压",
+      "fail_penalty_suspicion": 30
+    },
+    {
+      "level_id": 10,
+      "npc": "外星人X-09",
+      "question": "逻辑校验失败：碳基生物的月薪三千与戴森球算力存在致命悖论！",
+      "best_counter": "跨流派三连组合 + 随橙想（A01）",
+      "fail_penalty_suspicion": 35
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+﻿; Engine configuration file.
+
+config_version=5
+
+[application]
+
+config/name="阳台论道：这根烟有点狂"
+run/main_scene="res://scenes/main_2d_theater.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[gui]
+
+theme/custom_font="res://resources/fonts/Deng.ttf"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"

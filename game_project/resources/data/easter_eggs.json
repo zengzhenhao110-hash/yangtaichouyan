@@ -1,0 +1,214 @@
+{
+  "version": "1.0",
+  "total_count": 26,
+  "eggs": [
+    {
+      "id": "EE01",
+      "category": "scene",
+      "level_id": 1,
+      "name": "城中村摩斯暗号",
+      "trigger": "对着对面黑窗开合火机3短3长3短",
+      "reward": "对面大爷举牌劝睡 + 免费降露馅"
+    },
+    {
+      "id": "EE02",
+      "category": "scene",
+      "level_id": 2,
+      "name": "天台摸鱼战神",
+      "trigger": "用烟头点燃天台角落废弃PPT",
+      "reward": "Buff班味清零：职场卡+40%"
+    },
+    {
+      "id": "EE03",
+      "category": "scene",
+      "level_id": 7,
+      "name": "腊肉借香术",
+      "trigger": "烟头靠近墙上腊肉熏3秒",
+      "reward": "七大姑忘问工资，露馅-50%"
+    },
+    {
+      "id": "EE04",
+      "category": "scene",
+      "level_id": 6,
+      "name": "丝绸睡衣剪标",
+      "trigger": "低头用火苗烧断袖口19.9吊牌",
+      "reward": "免疫查衣服来源质询"
+    },
+    {
+      "id": "EE05",
+      "category": "scene",
+      "level_id": 3,
+      "name": "本命年红裤衩护体",
+      "trigger": "盯着头顶红秋裤吹完一整轮高危牌",
+      "reward": "获得1次露馅锁血70%免死金牌"
+    },
+    {
+      "id": "EE06",
+      "category": "scene",
+      "level_id": 4,
+      "name": "大排档驻唱起哄",
+      "trigger": "弹飞烟灰命中楼下吉他音孔",
+      "reward": "全场不烧心，倍率+0.5x"
+    },
+    {
+      "id": "EE07",
+      "category": "scene",
+      "level_id": 5,
+      "name": "舌头粘栏杆警告",
+      "trigger": "连续点击结霜铁栏杆5次",
+      "reward": "搞笑语音 + 100金币"
+    },
+    {
+      "id": "EE08",
+      "category": "scene",
+      "level_id": 8,
+      "name": "泳池里的沉底手机",
+      "trigger": "俯视点击泳池底震动的老板来电手机",
+      "reward": "呛咳值增速减半"
+    },
+    {
+      "id": "EE09",
+      "category": "scene",
+      "level_id": 9,
+      "name": "隧道幽灵乘务员",
+      "trigger": "进隧道6秒内完全不动不吸气",
+      "reward": "赠送无限续杯绿皮神水"
+    },
+    {
+      "id": "EE10",
+      "category": "scene",
+      "level_id": 10,
+      "name": "向地球弹烟灰",
+      "trigger": "朝地球弹出一大截漂浮烟灰",
+      "reward": "划过大气层变流星，解锁传说成就"
+    },
+    {
+      "id": "EE11",
+      "category": "combo",
+      "level_id": 0,
+      "name": "赛博龙王降世",
+      "trigger": "单回合连打 R03 + T03 + A05",
+      "reward": "紫色闪电特效，本回合分数x4.0"
+    },
+    {
+      "id": "EE12",
+      "category": "combo",
+      "level_id": 0,
+      "name": "哲学顿悟：曼妙闭环",
+      "trigger": "同局连续3次用A03化解灵魂质询",
+      "reward": "听众当场认输直接通关"
+    },
+    {
+      "id": "EE13",
+      "category": "combo",
+      "level_id": 0,
+      "name": "低山臭水遇知音",
+      "trigger": "带阿强/老吴挂件打出J03后敬烟",
+      "reward": "双人仰望夜空萨克斯动画，双倍逼格3回合"
+    },
+    {
+      "id": "EE14",
+      "category": "combo",
+      "level_id": 0,
+      "name": "风也有烦恼",
+      "trigger": "风速>=4级时15秒不吸并打出J01",
+      "reward": "墨镜乌云对抽，30秒风速归零"
+    },
+    {
+      "id": "EE15",
+      "category": "combo",
+      "level_id": 0,
+      "name": "已读乱回之王",
+      "trigger": "露馅值99%时打出A01接金卡",
+      "reward": "怀疑度直接归零，限定称号"
+    },
+    {
+      "id": "EE16",
+      "category": "combo",
+      "level_id": 7,
+      "name": "工资基础，牛不基础",
+      "trigger": "全白板穷装打穿地狱老家关",
+      "reward": "结算镀金横幅"
+    },
+    {
+      "id": "EE17",
+      "category": "meta",
+      "level_id": 0,
+      "name": "哈基米护法",
+      "trigger": "给角落流浪橘猫喂小鱼干",
+      "reward": "查岗危机时自动喵一声引开注意力免1次QTE"
+    },
+    {
+      "id": "EE18",
+      "category": "meta",
+      "level_id": 0,
+      "name": "凌晨两点网抑云模式",
+      "trigger": "系统时间02:00-04:00进入游戏",
+      "reward": "细雨钢琴BGM + 赠限定卡凌晨两点懂王"
+    },
+    {
+      "id": "EE19",
+      "category": "meta",
+      "level_id": 0,
+      "name": "野生狗奶的恩赐",
+      "trigger": "1元火机连续5次打不着火",
+      "reward": "获得野生狗奶，本局火机必燃烟永不尽"
+    },
+    {
+      "id": "EE20",
+      "category": "meta",
+      "level_id": 0,
+      "name": "棘背龙形态觉醒",
+      "trigger": "连续5次极限弹灰暴击无失误",
+      "reward": "墙面影子变棘背龙，听众理智-30%"
+    },
+    {
+      "id": "EE21",
+      "category": "meta",
+      "level_id": 0,
+      "name": "反向健康防沉迷",
+      "trigger": "单次连续游玩超90分钟",
+      "reward": "听众劝歇，领500养生金币"
+    },
+    {
+      "id": "EE22",
+      "category": "physics",
+      "level_id": 0,
+      "name": "牛顿的棺材板",
+      "trigger": "单支烟全程保留95%以上烟灰不断",
+      "reward": "解锁传说皮肤反重力火种"
+    },
+    {
+      "id": "EE23",
+      "category": "physics",
+      "level_id": 0,
+      "name": "阳台甘道夫",
+      "trigger": "单次吐出三重嵌套烟圈穿过听众鼻子",
+      "reward": "烟雾变帆船，+800逼格"
+    },
+    {
+      "id": "EE24",
+      "category": "physics",
+      "level_id": 0,
+      "name": "无烟之境",
+      "trigger": "全程6分钟不点烟通关",
+      "reward": "隐藏结局电子戒烟圣人"
+    },
+    {
+      "id": "EE25",
+      "category": "physics",
+      "level_id": 0,
+      "name": "烫嘴绝杀",
+      "trigger": "香烟最后0.3秒打出绝杀卡通关",
+      "reward": "双倍段位分"
+    },
+    {
+      "id": "EE26",
+      "category": "physics",
+      "level_id": 0,
+      "name": "火机杂技师",
+      "trigger": "闲暇连划触发转火机+裤腿点火",
+      "reward": "免费附赠1层雷霆嘉豪充能"
+    }
+  ]
+}

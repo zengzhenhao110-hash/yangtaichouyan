@@ -1,0 +1,411 @@
+{
+  "version": "1.0",
+  "factions": [
+    "tech",
+    "wealth",
+    "jianghu",
+    "abstract"
+  ],
+  "cards": [
+    {
+      "id": "T01",
+      "name": "略懂底层架构",
+      "faction": "tech",
+      "rarity": "common",
+      "cost": 1,
+      "brag": 120,
+      "suspicion": 4,
+      "effect": "下一张科技卡露馅增量减半"
+    },
+    {
+      "id": "T02",
+      "name": "硅谷老友内推",
+      "faction": "tech",
+      "rarity": "common",
+      "cost": 1,
+      "brag": 150,
+      "suspicion": 6,
+      "effect": "对写字楼/大学生听众逼格额外+50"
+    },
+    {
+      "id": "T03",
+      "name": "家里养八百只龙虾",
+      "faction": "tech",
+      "rarity": "rare",
+      "cost": 2,
+      "brag": 260,
+      "suspicion": 10,
+      "effect": "每有一张同回合科技卡，额外+40逼格"
+    },
+    {
+      "id": "T04",
+      "name": "车库手搓光刻机",
+      "faction": "tech",
+      "rarity": "epic",
+      "cost": 3,
+      "brag": 480,
+      "suspicion": 18,
+      "effect": "烟灰长度>15mm时无视本卡露馅增量"
+    },
+    {
+      "id": "T05",
+      "name": "开源社区隐藏大佬",
+      "faction": "tech",
+      "rarity": "rare",
+      "cost": 2,
+      "brag": 240,
+      "suspicion": 8,
+      "effect": "抽1张牌，若为科技卡则免费打出"
+    },
+    {
+      "id": "T06",
+      "name": "算力炼丹副业",
+      "faction": "tech",
+      "rarity": "rare",
+      "cost": 2,
+      "brag": 280,
+      "suspicion": 11,
+      "effect": "消耗20%肺活量，本轮最终逼格x1.25"
+    },
+    {
+      "id": "T07",
+      "name": "马总深夜请教我",
+      "faction": "tech",
+      "rarity": "epic",
+      "cost": 3,
+      "brag": 520,
+      "suspicion": 20,
+      "effect": "紧跟吐烟圈后打出，露馅值反而-10%"
+    },
+    {
+      "id": "T08",
+      "name": "具身智能代我上班",
+      "faction": "tech",
+      "rarity": "epic",
+      "cost": 2,
+      "brag": 380,
+      "suspicion": 12,
+      "effect": "本局剩余时间每回合自动+1气场"
+    },
+    {
+      "id": "T09",
+      "name": "量子波动速读财报",
+      "faction": "tech",
+      "rarity": "legendary",
+      "cost": 3,
+      "brag": 680,
+      "suspicion": 22,
+      "effect": "每拥有10%露馅值，本卡基础分+100"
+    },
+    {
+      "id": "T10",
+      "name": "手搓戴森球原型机",
+      "faction": "tech",
+      "rarity": "mythic",
+      "cost": 4,
+      "brag": 1200,
+      "suspicion": 30,
+      "effect": "强制触发窗外天象巨变，未露馅直接进入雷霆嘉豪状态"
+    },
+    {
+      "id": "R01",
+      "name": "顺手买套房放杂物",
+      "faction": "wealth",
+      "rarity": "common",
+      "cost": 1,
+      "brag": 140,
+      "suspicion": 7,
+      "effect": "佩戴手表挂件时额外+60逼格"
+    },
+    {
+      "id": "R02",
+      "name": "钱只是数字罢了",
+      "faction": "wealth",
+      "rarity": "common",
+      "cost": 1,
+      "brag": 130,
+      "suspicion": 5,
+      "effect": "本回合进行过弹灰则露馅增量归零"
+    },
+    {
+      "id": "R03",
+      "name": "古法窖藏特供烟",
+      "faction": "wealth",
+      "rarity": "rare",
+      "cost": 2,
+      "brag": 250,
+      "suspicion": 9,
+      "effect": "本支烟燃速-30%，烟灰韧性+25%"
+    },
+    {
+      "id": "R04",
+      "name": "华尔街当年往事",
+      "faction": "wealth",
+      "rarity": "rare",
+      "cost": 2,
+      "brag": 290,
+      "suspicion": 12,
+      "effect": "听众处于听入迷状态时本卡倍率翻倍"
+    },
+    {
+      "id": "R05",
+      "name": "不经意掉出超跑钥匙",
+      "faction": "wealth",
+      "rarity": "epic",
+      "cost": 2,
+      "brag": 420,
+      "suspicion": 14,
+      "effect": "触发掉钥匙特写，暴击率+50%"
+    },
+    {
+      "id": "R06",
+      "name": "家族信托嫌我太高调",
+      "faction": "wealth",
+      "rarity": "epic",
+      "cost": 3,
+      "brag": 500,
+      "suspicion": 16,
+      "effect": "抵消下次查收入/查房产类灵魂质询"
+    },
+    {
+      "id": "R07",
+      "name": "体验底层生活罢了",
+      "faction": "wealth",
+      "rarity": "rare",
+      "cost": 1,
+      "brag": 200,
+      "suspicion": 6,
+      "effect": "在城中村/宿舍/绿皮车场景逼格翻倍且露馅-8%"
+    },
+    {
+      "id": "R08",
+      "name": "私人岛屿信号不好",
+      "faction": "wealth",
+      "rarity": "epic",
+      "cost": 3,
+      "brag": 460,
+      "suspicion": 15,
+      "effect": "强制中断来电/门禁危机并转为装逼加分"
+    },
+    {
+      "id": "R09",
+      "name": "收购对手公司玩玩",
+      "faction": "wealth",
+      "rarity": "legendary",
+      "cost": 4,
+      "brag": 820,
+      "suspicion": 24,
+      "effect": "消耗100金币演出撒币，听众怀疑度-20%"
+    },
+    {
+      "id": "R10",
+      "name": "这片夜景归我管",
+      "faction": "wealth",
+      "rarity": "mythic",
+      "cost": 4,
+      "brag": 1350,
+      "suspicion": 28,
+      "effect": "与极限红区弹灰联动触发3.0x终结暴击"
+    },
+    {
+      "id": "J01",
+      "name": "我抽一半，风抽一半",
+      "faction": "jianghu",
+      "rarity": "common",
+      "cost": 1,
+      "brag": 110,
+      "suspicion": -5,
+      "effect": "每1级风速额外+40逼格并-3%露馅"
+    },
+    {
+      "id": "J02",
+      "name": "当年那场雨很大",
+      "faction": "jianghu",
+      "rarity": "common",
+      "cost": 1,
+      "brag": 120,
+      "suspicion": -3,
+      "effect": "本回合所有江湖卡基础分+45"
+    },
+    {
+      "id": "J03",
+      "name": "青梅牛马的羁绊",
+      "faction": "jianghu",
+      "rarity": "rare",
+      "cost": 2,
+      "brag": 220,
+      "suspicion": -8,
+      "effect": "触发敬烟判定，成功则连击进度翻倍"
+    },
+    {
+      "id": "J04",
+      "name": "低山臭水遇知音",
+      "faction": "jianghu",
+      "rarity": "epic",
+      "cost": 2,
+      "brag": 360,
+      "suspicion": -12,
+      "effect": "上一张为J03时本卡分数x2.5"
+    },
+    {
+      "id": "J05",
+      "name": "懂的都懂，不细说",
+      "faction": "jianghu",
+      "rarity": "rare",
+      "cost": 1,
+      "brag": 180,
+      "suspicion": -10,
+      "effect": "本回合免疫后续露馅惩罚"
+    },
+    {
+      "id": "J06",
+      "name": "曾经我也是一匹狼",
+      "faction": "jianghu",
+      "rarity": "rare",
+      "cost": 2,
+      "brag": 260,
+      "suspicion": 4,
+      "effect": "深度肺吸后打出降低30%呛咳值"
+    },
+    {
+      "id": "J07",
+      "name": "退隐江湖只求不烧心",
+      "faction": "jianghu",
+      "rarity": "epic",
+      "cost": 3,
+      "brag": 400,
+      "suspicion": -15,
+      "effect": "开启2回合不烧心领域，怀疑增速-60%"
+    },
+    {
+      "id": "J08",
+      "name": "哥抽的不是烟是寂寞",
+      "faction": "jianghu",
+      "rarity": "rare",
+      "cost": 2,
+      "brag": 230,
+      "suspicion": -6,
+      "effect": "每留存1秒深吸子弹时间基础分+55"
+    },
+    {
+      "id": "J09",
+      "name": "替兄弟扛过大事",
+      "faction": "jianghu",
+      "rarity": "legendary",
+      "cost": 3,
+      "brag": 650,
+      "suspicion": 10,
+      "effect": "在大排档/绿皮车/北方小区回满肺活量"
+    },
+    {
+      "id": "J10",
+      "name": "阳台上的孤胆教父",
+      "faction": "jianghu",
+      "rarity": "mythic",
+      "cost": 4,
+      "brag": 1100,
+      "suspicion": -20,
+      "effect": "固化当前烟灰为金刚不坏灰持续20秒"
+    },
+    {
+      "id": "A01",
+      "name": "随橙想",
+      "faction": "abstract",
+      "rarity": "common",
+      "cost": 0,
+      "brag": 90,
+      "suspicion": 2,
+      "effect": "万能连招粘合剂：强行让前后两张不同流派享受同流派羁绊"
+    },
+    {
+      "id": "A02",
+      "name": "话糙理不糙",
+      "faction": "abstract",
+      "rarity": "common",
+      "cost": 1,
+      "brag": 110,
+      "suspicion": -4,
+      "effect": "降低上一张卡50%露馅增量"
+    },
+    {
+      "id": "A03",
+      "name": "不知道，我的身材很曼妙",
+      "faction": "abstract",
+      "rarity": "epic",
+      "cost": 2,
+      "brag": 350,
+      "suspicion": -25,
+      "effect": "灵魂质询神技：直接干烧听众CPU清空本轮怀疑"
+    },
+    {
+      "id": "A04",
+      "name": "前额叶友好模式",
+      "faction": "abstract",
+      "rarity": "rare",
+      "cost": 2,
+      "brag": 210,
+      "suspicion": -15,
+      "effect": "听众2回合内放弃逻辑校验，露馅增量减半"
+    },
+    {
+      "id": "A05",
+      "name": "豪到我了（雷霆降临）",
+      "faction": "abstract",
+      "rarity": "legendary",
+      "cost": 3,
+      "brag": 600,
+      "suspicion": 15,
+      "effect": "强制激活雷霆嘉豪爆气形态2回合"
+    },
+    {
+      "id": "A06",
+      "name": "心理委员，俺不得劲",
+      "faction": "abstract",
+      "rarity": "rare",
+      "cost": 1,
+      "brag": 160,
+      "suspicion": -18,
+      "effect": "呛咳/掉灰/露馅>75%时可用，卖惨反赚300逼格"
+    },
+    {
+      "id": "A07",
+      "name": "你的胆子真是肥嘟嘟",
+      "faction": "abstract",
+      "rarity": "rare",
+      "cost": 2,
+      "brag": 240,
+      "suspicion": 5,
+      "effect": "70%概率反向震慑查岗危机或质询听众"
+    },
+    {
+      "id": "A08",
+      "name": "豆包式先说结论",
+      "faction": "abstract",
+      "rarity": "common",
+      "cost": 1,
+      "brag": 150,
+      "suspicion": -6,
+      "effect": "下轮抽牌至少包含1张史诗以上稀有卡"
+    },
+    {
+      "id": "A09",
+      "name": "疯狂水世界警告",
+      "faction": "abstract",
+      "rarity": "legendary",
+      "cost": 3,
+      "brag": 720,
+      "suspicion": 18,
+      "effect": "听众1回合无法发动反吹或拆台技能"
+    },
+    {
+      "id": "A10",
+      "name": "龙卷风摧毁停车场",
+      "faction": "abstract",
+      "rarity": "mythic",
+      "cost": 5,
+      "brag": 1600,
+      "suspicion": 10,
+      "effect": "全屏荒诞拼接大片终结技，直接轰碎听众防线"
+    }
+  ]
+}
